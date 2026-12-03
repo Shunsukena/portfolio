@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const lastUpdated = '2026年4月26日';
+const lastUpdated = '2026年12月4日';
 ---
 
 <Layout
@@ -21,8 +21,7 @@ const lastUpdated = '2026年4月26日';
       <h1 class="font-display text-2xl font-semibold text-slate-900">
         プライバシーポリシー
       </h1>
-      <p class="mt-1 text-xs text-slate-500">最終改定日：{lastUpdated}（AdMob
-        ・課金の範囲を明文化）</p>
+      <p class="mt-1 text-xs text-slate-500">最終改定日：{lastUpdated}（AI機能・サブスクリプション・課金・AdMobの範囲を明文化）</p>
     </header>
 
     <div
@@ -30,13 +29,7 @@ const lastUpdated = '2026年4月26日';
     >
       <p>
         yanachan apps
-        および本ウェブサイト（以下併せて「当サービス」といいます。）の運営者（以下「当方」といいます。）は、個人情報の保護の重要性に鑑み、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）その他関連法令・ガイドラインを遵守し、適切に取り扱います。        本プライバシーポリシー（以下「本ポリシー」といいます。）は、当方がどのように個人関連情報を取得・利用し、その他取り扱うかを説明するものです。なお、当方が配信するモバイルアプリで取り扱う主な事項は、<strong>広告配信（主に
-          Google
-          AdMob
-          による広告識別子の利用及び、必要に応じたトラッキング）並びに
-          App
-          Store
-          上で行うアプリ内課金</strong>の程度の範囲に想定し、本ポリシー上も当該範囲に沿って記載します。
+        および本ウェブサイト（以下併せて「当サービス」といいます。）の運営者（以下「当方」といいます。）は、個人情報の保護の重要性に鑑み、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）その他関連法令・ガイドラインを遵守し、適切に取り扱います。本プライバシーポリシー（以下「本ポリシー」といいます。）は、当方がどのように個人関連情報や送信データを取り扱うかを説明するものです。なお、当方が配信するモバイルアプリで取り扱う主な事項は、<strong>AI学習機能（質問応答・画像読み取りによる問題作成等）に伴う外部AIサービスへのデータ送信、App Store 上で行うアプリ内課金・サブスクリプション、並びに必要に応じた広告配信（Google AdMob 等）</strong>の範囲とし、本ポリシー上も当該範囲に沿って記載します。
         <a
           class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
           href="/terms"
@@ -46,13 +39,10 @@ const lastUpdated = '2026年4月26日';
 
       <section>
         <h2 class="font-display text-base font-semibold text-slate-900">
-          1. 取得する情報
+          1. 取得・送信する情報
         </h2>
         <p class="mt-2">
-          当方は、当サービスの性質上、次の情報を取得する場合があります。実際の取得の有無はアプリの構成により異なりますが、<strong>現時点で想定する主な範囲は、第三者による広告配信（AdMob
-            等）に伴う識別子の利用、ならびに App
-            Store
-            経由のアプリ内課金に関する取引に関する情報</strong>です。
+          当方は、当サービスの性質上、次の情報を取得または外部サービスへ送信する場合があります。実際の取得・送信の有無はアプリや機能の利用状況により異なります。
         </p>
         <ul
           class="mt-2 list-outside list-disc space-y-2 pl-5 marker:text-slate-400"
@@ -67,11 +57,37 @@ const lastUpdated = '2026年4月26日';
           </li>
           <li>
             <span class="font-medium text-slate-800"
+              >（各モバイルアプリ）AI学習機能における送信データ（道場AI・画像読み取り問題作成等）</span
+            >：利用者が AI 質問または画像からの問題作成機能を自ら実行した場合に限り、<strong>入力した質問テキスト、現在閲覧中の問題・図解・学習成績サマリー等の参照コンテキスト、並びにカメラ撮影または写真ライブラリから利用者が明示的に選択した画像データ</strong>を、当方の中継サーバー（Cloudflare Workers）を経由して外部生成AIサービス（Google Gemini API）へ送信します。カメラおよび写真ライブラリへのアクセスは、利用者が撮影または画像選択を操作した画像のみを対象とし、バックグラウンドでの自動取得は行いません。なお、患者氏名・住所・処方箋上の個人特定情報・顔写真・機密情報等を含む画像は送信しないようご注意ください。
+          </li>
+          <li>
+            <span class="font-medium text-slate-800"
+              >（各モバイルアプリ）端末内に保存される学習・ポイントデータ</span
+            >：学習進捗、正答履歴、メモ、自作問題、保有 AI ポイント、連続達成日数、不正・重複防止用の画像ハッシュ値、エラー待機状態等は、利用者の端末内（ローカルストレージ）に保存されます。これらのデータは原則としてアプリをアンインストールすると消去されます。
+          </li>
+          <li>
+            <span class="font-medium text-slate-800"
+              >（各モバイルアプリ）アプリ内課金・サブスクリプション</span
+            >：買い切り型アイテム、消耗型 AI ポイント、月額自動更新サブスクリプションの購入は、原則として
+            <strong>Apple
+              による取引</strong>の下、App Store
+            の枠内で行われます。当方は、当該枠組みに基づき、<strong>購入の事実、商品
+              / 課金アイテム識別子、トランザクション識別子、購入日時・有効期限、購入復元・返金等の扱いに必要な範囲の情報、Apple
+              が当方に提供する範囲の識別子</strong>等を取得又は照合し得るものとし、<strong>クレジットカード番号等、決済の中核的な情報を当方のサーバで直接保持・処理することはありません</strong>。購入の解約・返金等は
+            <a
+              class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
+              href="https://www.apple.com/legal/internet-services/itunes/ja/terms.html"
+              rel="noreferrer"
+              target="_blank"
+              >Apple</a
+            >の方針に従います。
+          </li>
+          <li>
+            <span class="font-medium text-slate-800"
               >（各モバイルアプリ）広告・トラッキング（主に Google
-              AdMob）</span
+              AdMob 等を使用する場合）</span
             >：広告配信、効果測定、不適切表示の防止、不正利用の把握のため、<strong>広告用の識別子</strong>（iOS
-            の「IDFA へのトラッキングを許可」等、OS
-            付与の枠組みの下）や、広告 SDK が端末上で収集する技術的な情報（言語、端末又は
+            の「App トラッキング」の枠組みの下）や、広告 SDK が端末上で収集する技術的な情報（言語、端末又は
             OS の種類、広告識別子、広告表示・反応状況等。具体的な区分は
             <a
               class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
@@ -81,28 +97,9 @@ const lastUpdated = '2026年4月26日';
               >AdMob
               ヘルプ等</a
             >）を、Google
-            及び同社が定める配信又は測定パートナーが、各アプリ上で取得又は利用し得ます。<strong>トラッキング</strong>（iOS
-            では App
-            トラッキングの枠内での利用）又は、地域に応じた同意管理の表示等が求められる場合、OS
+            及び同社が定める配信又は測定パートナーが、各アプリ上で取得又は利用し得ます。トラッキング又は同意管理の表示が求められる場合、OS
             又は同 SDK
-            により、貴殿の同意若しくは拒否の設定が反映されます。拒否又は制限の場合、パーソナライズ度の低い広告等が表示され得る旨、利用時の画面説明にも従います。
-          </li>
-          <li>
-            <span class="font-medium text-slate-800"
-              >（各モバイルアプリ）アプリ内課金</span
-            >：有料機能・消耗品等の購入は、原則として
-            <strong>Apple
-              による取引</strong>の下、App Store
-            の枠内で行われます。当方は、当該枠組みに基づき、<strong>購入の事実、商品
-              / 課金アイテム識別子、購入日時、返金等の扱いに必要な範囲の情報、Apple
-              が当方に提供する範囲の識別子</strong>等を取得又は照合し得るものとし、<strong>クレジットカード番号等、決済の中核的な正誤を直接当方のサーバが保持・処理する事業は、現時点想定上は行いません</strong>。購入の解約・返金等は
-            <a
-              class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
-              href="https://www.apple.com/legal/internet-services/itunes/ja/terms.html"
-              rel="noreferrer"
-              target="_blank"
-              >Apple</a
-            >の方針に従います。
+            により、貴殿の同意若しくは拒否の設定が反映されます。
           </li>
           <li>
             各アプリの配布元に表示される
@@ -116,7 +113,7 @@ const lastUpdated = '2026年4月26日';
               >Google
               プライバシーポリシー</a
             >
-            等を、本ポリシーと併せて必ずご確認ください。
+            等を、本ポリシーと併せてご確認ください。
           </li>
         </ul>
       </section>
@@ -131,20 +128,17 @@ const lastUpdated = '2026年4月26日';
         <ul
           class="mt-2 list-outside list-disc space-y-1 pl-5 marker:text-slate-400"
         >
+          <li>AI質問への解説・弱点アドバイス回答の生成、および選択画像からの学習問題作成機能の提供のため</li>
+          <li>AI利用時のアクセス制御、APIキー保護、月間利用上限・過負荷対策、重複送信や不正利用の防止のため</li>
           <li>お問い合わせ・苦情・ご相談への対応、本人確認、連絡のため</li>
-          <li
-            >本ウェブサイト及び本ページの円滑な提供、表示、セキュリティ、不正利用の防止のため</li
-          >
-          <li
-            >モバイルアプリにおいて、<strong>無料枠等を支えるための第三者配信型広告の表示、広告の配信最適化、効果測定、トラッキング枠内での利用</strong>、並びに<strong>有料
-              / 非有料表示の区別、購入済み利用権の有効性の確認、課金に関する表示・サポート、不正な課金の疑いの調査等</strong>（いずれも、第1条の取得範囲に従います。）</li
-          >
+          <li>本ウェブサイト及び各アプリの円滑な提供、表示、セキュリティ維持のため</li>
+          <li>
+            モバイルアプリにおける<strong>購入済み利用権・サブスクリプション・ポイント残高の検証と反映、購入復元・サポート、不正課金の疑いの調査等</strong>、並びに対応アプリにおける第三者配信型広告の表示・計測・最適化のため
+          </li>
           <li>法令に基づく対応、紛争の解決、権利保護のため</li>
         </ul>
         <p class="mt-2 text-sm text-slate-600">
-          大規模な会員名簿の運用、自前の決済事業、位置情報の継続追跡等は、<strong>現時点の当サービス上は想定しておりません</strong>。将来追加する場合は、本ポリシー上又は
-          App
-          掲出を改め、必要に応じ同意取得等を行います。
+          利用者の氏名・住所等を紐づけた大規模な会員データベースの運用や、位置情報の継続追跡等は、<strong>現時点の当サービス上は行っておりません</strong>。将来追加する場合は、本ポリシー及びストア掲出を改め、必要に応じ同意取得等を行います。
         </p>
       </section>
 
@@ -158,15 +152,13 @@ const lastUpdated = '2026年4月26日';
         <ul
           class="mt-2 list-outside list-disc space-y-1 pl-5 marker:text-slate-400"
         >
+          <li>利用者が自ら AI 機能等を実行し、回答・問題生成のために必要な質問文・画像等を外部 AI サービスへ送信する場合</li>
           <li>法令に基づく場合</li>
           <li>人の生命、身体又は財産の保護のために必要で、本人の同意を得ることが困難な場合</li>
           <li>公衆衛生の向上又は児童の健全な育成の推進のために特に必要で、本人の同意を得ることが困難な場合等（法令の定めに従います。）</li>
         </ul>
         <p class="mt-2">
-          上記のほか、<strong>Google
-            フォーム</strong>によるお問い合わせ、<strong>AdMob
-            等を通じた広告・測定事業者</strong>、<strong>App
-            Store / Apple による課金処理</strong>の各文脈で、上記外の事業者が、法令又は同社の方針に従い、識別子、利用状況、決済上の要約情報等を保持し得ます。同取得が「第三者提供」又は受託に該当するかは、個別の枠組み及び法解釈に従います。各提供者の利用規約・プライバシー表示を併せてご確認ください。
+          上記のほか、<strong>Google Gemini API</strong>によるAI処理、<strong>Cloudflare Workers</strong>によるAPI中継、<strong>Google フォーム</strong>によるお問い合わせ、<strong>App Store / Apple</strong>による課金・サブスクリプション処理、並びに<strong>AdMob</strong>等を通じた広告・測定の各文脈で、各事業者が法令又は同社の方針に従い、データや識別子等を取り扱う場合があります。各提供者の利用規約・プライバシー表示を併せてご確認ください。
         </p>
       </section>
 
@@ -175,50 +167,56 @@ const lastUpdated = '2026年4月26日';
           4. 委託・利用する主な第三者サービス
         </h2>
         <p class="mt-2">
-          当方は、上記利用目的の達成に必要な範囲で、当サービスの一部又は当方に代わるデータ処理を、第三者（受託先又は同時に独立の管理者となる事業者）に委託又は当該事業者の提供する SDK
-          を組み込む場合があります。委託先の選定、秘密保持、契約、法令に基づく安全管理措置及び、必要に応じた監督に努めます。
+          当方は、上記利用目的の達成に必要な範囲で、当サービスの一部又はデータ処理を、次の第三者サービス（受託先又は外部提供者）に委託又は連携しています。委託先の選定、契約条件の確認、安全管理措置に努めます。
         </p>
-        <p class="mt-2">現時点で、当方が想定する主な枠組みは次のとおりです。</p>
         <ul
-          class="mt-2 list-outside list-disc space-y-1 pl-5 marker:text-slate-400"
+          class="mt-2 list-outside list-disc space-y-2 pl-5 marker:text-slate-400"
         >
           <li>
-            <span class="font-medium text-slate-800">Google（フォーム、広告 AdMob
-              等）</span>：お問い合わせ、広告配信、計測、トラッキング枠、Cookie
-            等の各提供。
+            <span class="font-medium text-slate-800">Google LLC（Gemini API / Google フォーム / 広告 AdMob 等）</span>：AI質問応答・画像からのテキスト読み取りと4択問題作成（質問テキスト、学習集計サマリー、選択画像データを送信）、お問い合わせ対応、広告配信・計測。
             <a
               class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
               href="https://policies.google.com/privacy?hl=ja"
               rel="noreferrer"
               target="_blank"
-              >プライバシー</a
+              >Google プライバシーポリシー</a
+            >、<a
+              class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
+              href="https://ai.google.dev/gemini-api/terms"
+              rel="noreferrer"
+              target="_blank"
+              >Gemini API 利用規約</a
             >、<a
               class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
               href="https://policies.google.com/technologies/ads?hl=ja"
               rel="noreferrer"
               target="_blank"
               >広告</a
-            >等を参照ください。
+            >を参照ください。
+          </li>
+          <li>
+            <span class="font-medium text-slate-800">Cloudflare, Inc.（Cloudflare Workers / KV / Pages）</span>：本ウェブサイトのホスティング、並びに AI 機能における API キー保護・アプリ認証・全体利用上限（月間総リクエスト数の計上）および不正利用防止のための中継プロキシ処理。なお、中継サーバーの KV には月単位の総利用回数のみを保持し、質問本文や画像データ自体は中継サーバー上に恒久保存しません（障害解析のため、利用モデル・HTTP ステータス・エラーログ等の最小限の通信記録を一時保持する場合があります）。
+            <a
+              class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
+              href="https://www.cloudflare.com/privacypolicy/"
+              rel="noreferrer"
+              target="_blank"
+              >Cloudflare プライバシーポリシー</a
+            >を参照ください。
           </li>
           <li>
             <span class="font-medium text-slate-800"
-              >Apple（App
-              Store、課金、プライバシー通知の掲出等）</span
-            >：アプリの配信、<strong>アプリ内課金</strong>の取引手続、レシート、詐欺防止等。
+              >Apple Inc.（App Store、アプリ内課金・サブスクリプション、プライバシー通知等）</span
+            >：アプリの配信、買い切り型アイテム・消耗型ポイント・月額自動更新サブスクリプションの決済手続、購入復元、詐欺防止等。
             <a
               class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
               href="https://www.apple.com/legal/privacy/jp/"
               rel="noreferrer"
               target="_blank"
-              >プライバシー</a
-            >等を参照ください。
+              >Apple プライバシーポリシー</a
+            >を参照ください。
           </li>
         </ul>
-        <p class="mt-2 text-sm text-slate-600">
-          広告メディアーション等で他社の広告
-          SDK
-          を追加する場合、同第三者の方針が適用され得、本ポリシー及びストア上の掲出を改め案内します。課金以外に当方自前のサーバで大規模な個人データの保管を行う事業形態は、現想定上は重視しません。
-        </p>
       </section>
 
       <section>
@@ -226,7 +224,7 @@ const lastUpdated = '2026年4月26日';
           5. 国外への移転
         </h2>
         <p class="mt-2">
-          上記委託先等のデータ保管場所又は同提供者の国が日本国外に所在する場合、当該国の法制度に従い、提供先が講じる保護措置、契約上の必要な措置等の内容に応じて、法令の手続又は当該措置等に従い取り扱います。欧盟域（EEA）等の利用者に該当する場合の追加の権利等については、当該法令が適用される限り、同法令に従います（該当する方はお問い合わせください。）。
+          上記第三者サービス（Google LLC、Cloudflare, Inc.、Apple Inc. 等）のデータ処理サーバや運営拠点が米国その他日本国外に所在する場合、当該国の法制度および各提供者が講じる保護措置・契約条項等に従い取り扱われます。欧州経済領域（EEA）等の利用者に該当する場合の追加の権利等については、適用法令に従い対応します。
         </p>
       </section>
 
@@ -235,24 +233,18 @@ const lastUpdated = '2026年4月26日';
           6. 安全管理措置
         </h2>
         <p class="mt-2">
-          当方は、取り扱う個人データの漏えい、滅失又は毀損の防止その他の安全管理のため、組織的・人的・物理的・技術的に合理的な安全対策に努め、必要に応じて改善します。ただし、インターネット上の通信又は端末上の要因等により、当方の責めに帰し得ない範囲で不具合が生じ得る点はご了承ください。
+          当方は、取り扱う情報の漏えい、滅失又は毀損の防止その他の安全管理のため、HTTPS（TLS）による通信の暗号化、APIキーのサーバー側秘匿化、アクセス制御その他技術的・組織的に合理的な安全対策に努めます。ただし、インターネット通信や端末環境等に起因し、当方の責めに帰し得ない範囲で障害が生じ得る点はご了承ください。
         </p>
       </section>
 
       <section>
         <h2 class="font-display text-base font-semibold text-slate-900">
-          7. Cookie・端末上の識別子
+          7. Cookie・端末上の識別子・ローカル保存
         </h2>
         <p class="mt-2">
           本ウェブサイトは、利便性の向上、表示の最適化のため
           Cookie
-          等を使用する場合があります。各モバイルアプリでは、Cookie
-            に加え、<strong>OS
-            又は AdMob
-            等の SDK
-            により、広告識別子、ローカルストレージ、類似の識別子</strong>が用いられ得、トラッキング制御は
-          OS
-          の「プライバシー」「広告のトラッキング」等の設定に従います。端末上で広告のプライバシー設定を開く導線は、
+          等を使用する場合があります。各モバイルアプリでは、学習データ・ポイント・自作問題等を端末内ストレージに保存するほか、広告搭載アプリでは OS 又は AdMob 等の SDK により広告識別子等が用いられ得ます。トラッキング制御は OS の「プライバシーとセキュリティ」等の設定に従い自ら管理できます。設定方法は
           <a
             class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
             href="https://support.google.com/ads/answer/1660762?hl=ja"
@@ -268,9 +260,7 @@ const lastUpdated = '2026年4月26日';
             target="_blank"
             >Apple
             サポート</a
-          >を参照し、自ら制御又は制限を行うことが可能です（利用可否は
-          OS
-          等に依存します。）。
+          >をご参照ください。
         </p>
       </section>
 
@@ -279,7 +269,7 @@ const lastUpdated = '2026年4月26日';
           8. 保存期間
         </h2>
         <p class="mt-2">
-          当方は、利用目的の達成に必要な期間、又は法令上保存が義務付けられている期間、保存します。当該期間経過後、再利用できない形での削除、匿名化、又は廃棄等を行います。
+          当方は、利用目的の達成に必要な期間、又は法令上・運用セキュリティ上必要な期間情報を保持し、期間経過後は削除・匿名化・廃棄等を行います。端末内データは、利用者がアプリ内の初期化機能を実行するかアプリをアンインストールすることで消去されます。
         </p>
       </section>
 
@@ -288,7 +278,7 @@ const lastUpdated = '2026年4月26日';
           9. 開示等の手続
         </h2>
         <p class="mt-2">
-          貴殿が当方の保有個人データに関し、個人情報保護法上の定めに基づき、開示、訂正、追加、削除、利用の停止、第三者への提供の停止、第三者提供記録の開示等（以下「開示等」といいます。）を求める場合、当方が定める方法により、本人確認の上、遅滞なく合理的な範囲で対応します。法令により当方が対応を拒否し得る場合は、その理由を付してお知らせする場合があります。手続の詳細（申出方法、手数料の有無等）については、<a
+          貴殿が当方の保有個人データに関し、個人情報保護法上の定めに基づき、開示、訂正、追加、削除、利用の停止、第三者への提供の停止、第三者提供記録の開示等（以下「開示等」といいます。）を求める場合、当方が定める方法により、本人確認の上、遅滞なく合理的な範囲で対応します。法令により当方が対応を拒否し得る場合は、その理由を付してお知らせする場合があります。手続の詳細については、<a
             class="text-cyan-700 underline decoration-cyan-200 hover:text-cyan-900"
             href="https://forms.gle/YQCRc1M4JLJRrVVq9"
             rel="noreferrer"
@@ -303,7 +293,7 @@ const lastUpdated = '2026年4月26日';
           10. 未成年者
         </h2>
         <p class="mt-2">
-          本サービスが児童（未成年者）の利用者に大きく関わる場合、保護者の方の判断・同意の下でご利用ください。児童に関する個人データの取扱いが法令上特段の扱いを要する場合は、同法令に従います。
+          本サービスを未成年者の方が利用する場合（特にアプリ内課金やサブスクリプション、AI機能の利用を含む）、必ず保護者の方の同意・確認の下でご利用ください。
         </p>
       </section>
 
@@ -312,7 +302,7 @@ const lastUpdated = '2026年4月26日';
           11. 本ポリシーの変更
         </h2>
         <p class="mt-2">
-          当方は、法令の改正、当サービス内容の変更、又は社会通念の変化に伴い、本ポリシーを変更することがあります。変更後の本ポリシーは、本ページに掲載した日から効力を生じ、重要な変更である場合、当方が相当と認める方法（本サイト上の表示、メール、同意の取得等）で周知するよう努めます。
+          当方は、法令の改正、当サービス内容の変更、又は社会通念の変化に伴い、本ポリシーを変更することがあります。変更後の本ポリシーは、本ページに掲載した日から効力を生じ、重要な変更である場合、本サイト上またはアプリ内で周知するよう努めます。
         </p>
       </section>
 
@@ -331,7 +321,7 @@ const lastUpdated = '2026年4月26日';
         </p>
       </section>
 
-      <p class="pt-2 text-xs text-slate-500">以上、{lastUpdated}制定</p>
+      <p class="pt-2 text-xs text-slate-500">以上、{lastUpdated}改定</p>
 
       <hr class="my-8 border-slate-200" />
 
@@ -345,55 +335,41 @@ const lastUpdated = '2026年4月26日';
         <p class="mt-2">
           This Privacy Policy explains how yanachan apps and this website
           (collectively, the "Service") handle personal and related information.
-          We comply with applicable laws and guidelines and process data only to
-          the extent necessary for operating this Service.
+          We comply with applicable laws and process data only to the extent
+          necessary to operate and secure the Service.
         </p>
         <p class="mt-2">
-          In our mobile apps, the primary scope currently includes:
+          In our mobile apps, data handling primarily covers:
           <strong
-            >third-party advertising (mainly Google AdMob) and in-app purchases
-            via the App Store</strong
+            >AI-assisted study features (processing user-submitted prompts, study progress summaries, and user-selected images), App Store in-app purchases and auto-renewing subscriptions, and third-party advertising (where enabled, mainly Google AdMob)</strong
           >.
         </p>
         <ul
           class="mt-2 list-outside list-disc space-y-1 pl-5 marker:text-slate-400"
         >
           <li>
-            <span class="font-medium text-slate-800">Information We Collect</span
-            >: contact form input (e.g. email, inquiry content), technical
-            website access data (e.g. IP, timestamps, device data, cookies),
-            ad-related identifiers and technical signals collected by ad SDKs,
-            and transaction-related information for in-app purchases provided by
-            Apple within its framework.
+            <span class="font-medium text-slate-800">AI Features & Camera / Photo Library</span>:
+            When you explicitly use AI chat or image-based question creation, your prompt text, aggregated study summary / current problem context, and the photo or image you select are transmitted via our Cloudflare Workers proxy to Google Gemini API solely to generate educational explanations or quiz items. Camera and Photo Library access is strictly limited to images you actively capture or select. Please do not submit personal, patient, or confidential information.
           </li>
           <li>
-            <span class="font-medium text-slate-800">Purpose of Use</span>: to
-            provide and secure the Service, respond to inquiries, deliver and
-            measure ads, verify purchase entitlements, support billing-related
-            issues, and comply with legal obligations.
+            <span class="font-medium text-slate-800">Local Device Storage</span>:
+            Study history, custom questions, AI points, streak records, and anti-spam caches (such as hashes of unreadable images) are stored locally on your device and deleted if you uninstall the app.
           </li>
           <li>
-            <span class="font-medium text-slate-800">In-App Purchases</span>:
-            payments are processed by Apple. We do not directly store or process
-            core payment credentials such as full credit card numbers on our own
-            servers under the current Service design.
+            <span class="font-medium text-slate-800">In-App Purchases & Subscriptions</span>:
+            All purchases (one-time unlocks, consumable AI point packs, and monthly auto-renewing subscriptions) are processed by Apple via the App Store. We receive only transaction/entitlement verification metadata provided by Apple and never store payment card numbers.
           </li>
           <li>
-            <span class="font-medium text-slate-800"
-              >Third-Party Services</span
-            >: Google (forms, ads/measurement) and Apple (App Store, in-app
-            purchase processing, privacy-related notices). Please also review
-            each provider's policy.
+            <span class="font-medium text-slate-800">Third-Party Service Providers</span>:
+            Google LLC (Gemini API, Forms, AdMob), Cloudflare, Inc. (website hosting and API proxy/quota enforcement without persistently storing submitted prompt text or images), and Apple Inc. (App Store & IAP). Data may be processed in the United States or other jurisdictions where these providers operate.
           </li>
           <li>
-            <span class="font-medium text-slate-800">Controls and Rights</span
-            >: ad/tracking preferences can be managed in OS or provider settings
-            where available. For inquiries or requests regarding your personal
-            data, please use our contact form.
+            <span class="font-medium text-slate-800">Controls & Inquiries</span>:
+            You can manage OS privacy, camera/photo, and tracking permissions in your device settings. For data inquiries or requests, please contact us via our contact form.
           </li>
         </ul>
         <p class="mt-3 text-xs text-slate-500">
-          Enacted and last updated on {lastUpdated}.
+          Updated on {lastUpdated}.
         </p>
       </section>
     </div>
